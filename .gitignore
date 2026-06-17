@@ -1,0 +1,10 @@
+# Ignore all raw data CSV packages
+*.csv
+
+# Ignore evaluation/problem description sheets from the platform
+DATA_DICTIONARY.md
+STUDENT_FACING_PROBLEM_STATEMENT.md
+
+# Ignore local editor specific folders
+.vscode/
+.ipynb_checkpoints/
